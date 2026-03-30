@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>price-watcher.com</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>price-watcher.com</h1>
+        <p>Track live token prices from the Jupiter Price API.</p>
+      </header>
+
+      <section class="panel">
+        <label for="apiKey">Jupiter API key</label>
+        <input id="apiKey" type="password" placeholder="Paste your Jupiter API key" />
+
+        <label for="tokenIds">Token mint IDs (comma-separated)</label>
+        <textarea id="tokenIds" rows="4">So11111111111111111111111111111111111111112,JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN</textarea>
+
+        <div class="actions">
+          <button id="fetchPrices">Fetch Prices</button>
+          <button id="copyExample" class="secondary">Copy Example Request</button>
+        </div>
+
+        <p id="status" class="status" aria-live="polite"></p>
+      </section>
+
+      <section class="panel">
+        <h2>API Response</h2>
+        <pre id="output">Click “Fetch Prices” to load data.</pre>
+      </section>
+    </main>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
